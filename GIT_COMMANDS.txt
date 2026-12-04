@@ -1,0 +1,10 @@
+# Run these in the goride folder (Team Leader):
+git init
+git add .
+git commit -m "PROJ-01 initial project structure"
+git branch -M main
+git remote add origin https://github.com/<username>/goride.git
+git push -u origin main
+git checkout -b develop
+git push -u origin develop
+# Then: GitHub > Settings > Collaborators > add the other two members.
