@@ -1,7 +1,7 @@
 # GoRide - Ride-Sharing and Transportation Management System
 
 ## Overview
-A web and mobile ride-sharing platform connecting passengers with nearby approved drivers.
+A mobile ride-sharing platform connecting passengers with nearby approved drivers.
 Architecture: Client-Server, layered (controllers -> services -> repositories -> database).
 Patterns: Strategy (pricing), Observer (notifications), Adapter (map and payment services), Repository.
 
